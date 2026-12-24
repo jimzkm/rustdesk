@@ -7,6 +7,9 @@ on:
   workflow_dispatch:
   push:
     branches: [gss-branding]
+    paths-ignore:
+      - "flutter/android/**"
+      - ".github/workflows/gss-android.yml"
 
 permissions:
   contents: write
